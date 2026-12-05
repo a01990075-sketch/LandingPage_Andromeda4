@@ -12,3 +12,7 @@ La fecha del cronómetro está en `js/main.js` (30 de noviembre, 23:59:59).
 
 ## Ventanas de lanzamiento
 La sección *Ventanas de lanzamiento* lee `config.js` directamente de https://echucuan.github.io/rocketTecSinaloa2026/ , así que se actualiza sola cuando esa página cambie sus ventanas. Si esa página no responde, usa una copia de respaldo en `js/launch.js`.
+
+## Secciones pendientes
+Los espacios con borde punteado y la etiqueta "Pendiente" (clase `slot` en `index.html`) son los contenidos que faltan.
+Cuando tengas el material, sustituye ese bloque por tu imagen, video o texto. Las métricas de la sección 09 muestran "—" hasta que haya datos reales.
