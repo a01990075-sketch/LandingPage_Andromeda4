@@ -148,13 +148,13 @@
       <article class="member">
         <img class="photo" src="assets/moises.jpg" alt="Foto de Moises de Jesus Vega Pacheco" width="96" height="96" loading="lazy">
         <h3>Moises de Jesus Vega Pacheco</h3>
-        <span class="role pend">Rol por definir</span>
+        <span class="role">Organización y trabajo en equipo</span>
         <p>Proactivo, curioso y orientado a resultados. Le gusta mezclar creatividad y dinamismo.</p>
       </article>
       <article class="member">
         <img class="photo" src="assets/ximena.jpg" alt="Foto de Ximena Ledezma Gutiérrez" width="96" height="96" loading="lazy">
         <h3>Ximena Ledezma Gutiérrez</h3>
-        <span class="role pend">Rol por definir</span>
+        <span class="role">Componentes y simulaciones</span>
         <p>Curiosa y comprometida con aprender. Disfruta colaborar con personas de distintas perspectivas.</p>
       </article>
       <article class="member">
@@ -170,9 +170,7 @@
         <p>Creativa, positiva y organizada. Busca aprovechar oportunidades y salir de su zona de confort.</p>
       </article>
     </div>
-    <div class="slots one">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Descripción del trabajo colaborativo</h3></div>
-    </div>
+    <p class="big collab">Cada integrante aportó desde lo suyo: Karla con ideas y organización, Luis con análisis y solución de problemas, Ximena con componentes y simulaciones, Román con los modelos 3D en SolidWorks y Moisés con la organización del trabajo.</p>
 
   </section>
 
@@ -181,13 +179,17 @@
     <h2 data-n="03">Nuestra misión</h2>
     
     
-    <p class="big">Somos el Equipo 4 del Grupo 504 y construimos el cohete <strong>Andrómeda 4</strong> para el reto de Rocket Tec Sinaloa 2026.</p>
-    <div class="slots">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Descripción general del reto</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Objetivo del proyecto</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Importancia de predecir antes de experimentar</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Metodología: Física → Matemáticas → Computación</h3></div>
+    <div class="mission-grid">
+      <div><h3 class="mini">El reto</h3><p>El reto F1025B pide comprometerse con un cálculo antes de encender el motor y confrontarlo después con lo que registre el altímetro.</p></div>
+      <div><h3 class="mini">Nuestro objetivo</h3><p>Predecir el apogeo de Andrómeda 4 con un modelo propio en MATLAB y con Rocket Physics Lab, y comparar ambas predicciones con la altura medida.</p></div>
+      <div><h3 class="mini">Por qué predecir primero</h3><p>Cada lanzamiento consume un motor y arriesga la estructura. Si el resultado no se anticipó, queda poco por aprender.</p></div>
     </div>
+    <h3 class="sub">Metodología</h3>
+    <ol class="flow">
+      <li><strong>Física</strong><span>Segunda ley de Newton y cuatro fases de vuelo con sus fuerzas.</span></li>
+      <li><strong>Matemáticas</strong><span class="eq">m·dv/dt = T − m·g − ½·ρ·C<sub>D</sub>·A·v·|v|</span><span>Una ecuación diferencial sin solución cerrada.</span></li>
+      <li><strong>Computación</strong><span>Integración numérica con Runge-Kutta 4 en MATLAB y simulación completa en Rocket Physics Lab.</span></li>
+    </ol>
     <div class="panel partner">
       <h3 class="mini">Socio formador</h3>
       <p>Agradecemos a <strong>Optimen</strong> y al <strong>Clúster Aeroespacial del Bajío</strong> por hacer posible este reto.</p>
@@ -200,14 +202,14 @@
     <h2 data-n="04">Nuestra ruta de ingeniería</h2>
     <p class="muted intro">Ocho etapas, desde el equipo hasta la validación en campo.</p>
     <ol class="route">
-      <li class="done"><span class="n">1</span><span class="t">Formación del equipo e identidad visual</span><span class="st">Listo</span></li>
-      <li class="todo"><span class="n">2</span><span class="t">Diseño empírico del paracaídas</span><span class="st">Por documentar</span></li>
-      <li class="todo"><span class="n">3</span><span class="t">Modelación física del descenso</span><span class="st">Por documentar</span></li>
+      <li class="done"><span class="n">1</span><span class="t">Formación del equipo e identidad visual<span class="d">Nombre, logo, paleta y slogan del equipo.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">2</span><span class="t">Diseño empírico del paracaídas<span class="d">30 sep – 23 oct 2026 · Cuatro diseños probados desde 10 m y 18 m de altura.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">3</span><span class="t">Modelación física del descenso<span class="d">Caída libre y descenso con paracaídas.</span></span><span class="st">Listo</span></li>
       <li class="todo"><span class="n">4</span><span class="t">Simulaciones aerodinámicas</span><span class="st">Por documentar</span></li>
-      <li class="todo"><span class="n">5</span><span class="t">Caracterización experimental del motor</span><span class="st">Por documentar</span></li>
-      <li class="todo"><span class="n">6</span><span class="t">Diseño y manufactura del cohete</span><span class="st">Por documentar</span></li>
-      <li class="todo"><span class="n">7</span><span class="t">Simulación y predicción de vuelo</span><span class="st">Por documentar</span></li>
-      <li class="todo"><span class="n">8</span><span class="t">Lanzamientos y validación experimental</span><span class="st">Por documentar</span></li>
+      <li class="done"><span class="n">5</span><span class="t">Caracterización experimental del motor<span class="d">27 oct 2026 · Prueba estática con sensor de fuerza.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">6</span><span class="t">Diseño y manufactura del cohete<span class="d">Tres prototipos antes del diseño final.</span></span><span class="st">Listo</span></li>
+      <li class="doing"><span class="n">7</span><span class="t">Simulación y predicción de vuelo<span class="d">Rocket Physics Lab listo; falta confirmar el valor de MATLAB.</span></span><span class="st">En curso</span></li>
+      <li class="doing"><span class="n">8</span><span class="t">Lanzamientos y validación experimental<span class="d">Misiones Beta-2 y Beta-4. Falta la lectura del altímetro.</span></span><span class="st">En curso</span></li>
     </ol>
   </section>
 
@@ -215,30 +217,65 @@
   <section class="section" id="manufactura">
     <h2 data-n="05">Diseño y manufactura</h2>
     
+    
+    <figure class="figlight">
+      <img src="assets/cohete-diseno-rpl.png" alt="Diseño del cohete Andrómeda 4 en Rocket Physics Lab: ojiva con altímetro, cuerpo con centro de masa y centro de presión, y aletas con el motor al fondo; longitud total de 32.2 cm" width="1400" height="590" loading="lazy">
+      <figcaption>Diseño final en Rocket Physics Lab.</figcaption>
+    </figure>
+    <dl class="specs"><div><dt>Longitud</dt><dd>32.2 cm</dd></div><div><dt>Diámetro</dt><dd>28 mm</dd></div><div><dt>Masa total</dt><dd>48.8 g</dd></div><div><dt>Centro de masa</dt><dd>18.6 cm</dd></div><div><dt>Centro de presión</dt><dd>24.5 cm</dd></div><div><dt>Estabilidad</dt><dd>2.14 calibres</dd></div></dl>
+    <table class="tbl"><thead><tr><th>Componente</th><th>Material o detalle</th><th>Masa</th></tr></thead><tbody><tr><td>Ojiva</td><td>PLA Aero, 100 mm con manga</td><td>4.1 g</td></tr><tr><td>Cuerpo</td><td>Opalina 120 g, 216 mm</td><td>8.5 g</td></tr><tr><td>Porta-motor</td><td>PLA Aero</td><td>4.8 g</td></tr><tr><td>Aletas (4)</td><td>PLA Aero, 40 mm en la raíz</td><td>2.4 g</td></tr><tr><td>Paracaídas</td><td>Tela de paraguas, octagonal de 30 cm</td><td>5.2 g</td></tr><tr><td>Altímetro</td><td>Estes</td><td>12.0 g</td></tr><tr><td>Motor</td><td>Estes A10-3T (3 g de propelente)</td><td>8.0 g</td></tr><tr><td>Papel retardante, cinta y masas</td><td>Papel tratado contra el fuego</td><td>3.8 g</td></tr><tr class="tot"><td>Total al despegue</td><td></td><td>48.8 g</td></tr></tbody></table>
+    <p class="muted small">Prototipos: el primero con opalina gruesa y porta-motor y ojiva de PLA Aero; Beta-2 con ojiva provisional de plástico; Beta-4 con todas las piezas de PLA Aero.</p>
     <div class="slots">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Imagen del cohete diseñado en RPL</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Componentes diseñados en SolidWorks</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Proceso de impresión 3D</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Materiales utilizados, incluido PLA Aero</h3></div>
+        <div class="slot"><span class="badge">Pendiente</span><h3>Evidencias de la impresión 3D</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Proceso de ensamble</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Fotografías del cohete terminado</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Descripción general de los componentes</h3></div>
       </div>
+
   </section>
 
   <!-- 06 · EXPERIMENTACIÓN Y SIMULACIÓN -->
   <section class="section" id="pruebas">
     <h2 data-n="06">Experimentación y simulación</h2>
     
+    
+    <div class="two">
+      <article class="panel">
+        <h3 class="mini">Pruebas del paracaídas</h3>
+        <p>Probamos cuatro diseños desde el edificio 2 (unos 10 m) y desde el PEIS (unos 18 m). El diseño final usa tela de paraguas, forma octagonal de 15 cm de radio y un orificio al centro.</p>
+        <p class="stat-line"><strong>1.92 s → 7.5 s</strong><span>tiempo de caída desde 18 m, sin paracaídas y con el diseño final</span></p>
+      </article>
+      <article class="panel">
+        <h3 class="mini">Prueba estática del motor · 27 oct 2026</h3>
+        <ul class="mini-stats">
+          <li><strong>13.6 N</strong><span>empuje máximo</span></li>
+          <li><strong>≈0.9 s</strong><span>tiempo de combustión</span></li>
+          <li><strong>≈2.1 N·s</strong><span>impulso total*</span></li>
+        </ul>
+        <p class="muted small">*Calculado integrando la curva medida.</p>
+      </article>
+    </div>
+    <figure class="figdark">
+      <img src="assets/curva-empuje-prueba-estatica.png" alt="Curva experimental de empuje contra tiempo del motor A10-3T: sube hasta un pico de 13.6 newtons y baja a cerca de 1 newton durante casi un segundo" width="1600" height="720" loading="lazy">
+      <figcaption>Curva experimental empuje–tiempo. La simulación usa el empuje promedio del motor, 1.77 N durante 1.06 s.</figcaption>
+    </figure>
+    <h3 class="sub">Herramientas</h3>
+    <ul class="tools">
+      <li><strong>MATLAB</strong><span>Resuelve nuestro modelo con Runge-Kutta 4 y permite ver cómo cambia el vuelo al variar masa, arrastre o empuje.</span></li>
+      <li><strong>Rocket Physics Lab</strong><span>Simula el prototipo completo con su geometría, masa, motor, paracaídas y condiciones del sitio.</span></li>
+      <li><strong>SolidWorks</strong><span>Modela en 3D las piezas impresas, como la ojiva, las aletas y el porta-motor.</span></li>
+      <li><strong>Prueba estática</strong><span>Mide el empuje real del motor para comparar con el empuje promedio del modelo.</span></li>
+    </ul>
+    <p class="links">
+      <a class="btn-ghost" href="assets/datos/rpl_Mi_cohete_Rocket_Tec.m" download>Script de MATLAB</a>
+      <a class="btn-ghost" href="assets/datos/simulacion-rpl-andromeda4.csv" download>Datos de la simulación (CSV)</a>
+    </p>
     <div class="slots">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Pruebas del paracaídas</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Prueba estática del motor</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Curva experimental empuje–tiempo</h3></div>
+        <div class="slot"><span class="badge">Pendiente</span><h3>Videos o fotos de las pruebas del paracaídas</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>SolidWorks Flow Simulation</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Modelación y simulación en MATLAB</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Análisis realizado en RPL</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Utilidad de cada herramienta</h3></div>
+        <div class="slot"><span class="badge">Pendiente</span><h3>Capturas de la simulación en MATLAB</h3></div>
       </div>
+
   </section>
 
   <!-- 07 · LA FÍSICA DEL VUELO -->
@@ -246,20 +283,26 @@
     <h2 data-n="07">La física del vuelo</h2>
     
     
-    <ol class="phases">
-      <li><small>Fase I</small><strong>Despegue – MaxQ</strong></li>
-      <li><small>Fase II</small><strong>MaxQ – Apogeo</strong></li>
-      <li><small>Fase III</small><strong>Apogeo – Separación</strong></li>
-      <li><small>Fase IV</small><strong>Recuperación</strong></li>
+    <p class="big">Las cuatro fases ocurrieron en la simulación del diseño final. En el vuelo Beta-2 el paracaídas no se abrió, así que la fase IV no ocurrió ese día.</p>
+    <ol class="phase-cards">
+      <li><small>Fase I</small><strong>Despegue – MaxQ</strong><span class="int">0 – 1.06 s</span><ul><li>Empuje 1.77 N, peso 0.48 N y arrastre hasta 0.14 N.</li><li>Aceleración de 26.5 a 23.6 m/s².</li><li>Llega a 27.0 m/s y 14.6 m de altura.</li></ul></li>
+      <li><small>Fase II</small><strong>MaxQ – Apogeo</strong><span class="int">1.06 – 3.83 s</span><ul><li>Sin empuje; actúa el peso (el arrastre se desprecia en esta fase).</li><li>Aceleración constante de −9.81 m/s².</li><li>Alcanza el apogeo: 51.9 m.</li></ul></li>
+      <li><small>Fase III</small><strong>Apogeo – Separación</strong><span class="int">3.83 – 4.07 s</span><ul><li>Caída libre con el paracaídas guardado; dura 0.24 s.</li><li>Al abrirse el paracaídas baja a −2.41 m/s, a 51.6 m.</li></ul></li>
+      <li><small>Fase IV</small><strong>Recuperación</strong><span class="int">4.07 – 16.7 s</span><ul><li>Peso y arrastre del paracaídas (de 0.28 a 0.48 N).</li><li>La velocidad se estabiliza en −4.15 m/s.</li><li>Aterriza a los 16.7 s.</li></ul></li>
     </ol>
-    <div class="slots">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Explicación breve de las cuatro fases</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Principales fuerzas involucradas</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Gráfica de fuerzas F(t)</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Gráfica de aceleración a(t)</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Gráfica de velocidad v(t)</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Gráfica de posición s(t)</h3></div>
+    <h3 class="sub">Fuerzas que actúan</h3>
+    <ul class="forces">
+      <li><strong>Empuje (T)</strong><span>Hacia arriba, solo mientras funciona el motor.</span></li>
+      <li><strong>Peso (W)</strong><span>Hacia abajo, durante todo el vuelo.</span></li>
+      <li><strong>Arrastre (D)</strong><span>El aire se opone al movimiento. Con el paracaídas abierto aumenta mucho.</span></li>
+    </ul>
+    <ul class="kv"><li><strong>51.9 m</strong><span>apogeo simulado, a los 3.83 s</span></li><li><strong>27.0 m/s</strong><span>velocidad máxima</span></li><li><strong>16.7 s</strong><span>duración del vuelo</span></li><li><strong>−4.15 m/s</strong><span>velocidad de aterrizaje</span></li></ul>
+    <div class="seg" role="group" aria-label="Rango de tiempo de las gráficas">
+      <button type="button" class="on" data-set="vuelo" aria-pressed="true">Vuelo completo</button>
+      <button type="button" data-set="ascenso" aria-pressed="false">Ascenso (0–5 s)</button>
     </div>
+    <div class="graphs"><figure class="gcard"><img data-g="fuerzas" src="assets/grafica-fuerzas-vuelo.png" alt="Gráfica de fuerzas: empuje, peso, arrastre y su suma contra el tiempo, con las fases sombreadas" loading="lazy"><figcaption>Fuerzas y suma de fuerzas F(t)</figcaption></figure><figure class="gcard"><img data-g="aceleracion" src="assets/grafica-aceleracion-vuelo.png" alt="Gráfica de aceleración contra el tiempo, con las fases sombreadas" loading="lazy"><figcaption>Aceleración a(t)</figcaption></figure><figure class="gcard"><img data-g="velocidad" src="assets/grafica-velocidad-vuelo.png" alt="Gráfica de velocidad contra el tiempo, con las fases sombreadas" loading="lazy"><figcaption>Velocidad v(t)</figcaption></figure><figure class="gcard"><img data-g="posicion" src="assets/grafica-posicion-vuelo.png" alt="Gráfica de posición contra el tiempo, con las fases sombreadas" loading="lazy"><figcaption>Posición s(t)</figcaption></figure></div>
+    <p class="muted small">Gráficas de Rocket Physics Lab del diseño final de nuestro equipo.</p>
 
   </section>
 
@@ -286,37 +329,58 @@
         <a class="btn-ghost" href="https://echucuan.github.io/rocketTecSinaloa2026/" target="_blank" rel="noopener">Abrir Rocket Tec Sinaloa 2026</a>
       </div>
     </div>
-    <h3 class="sub">Nuestra campaña</h3>
+    
+    <h3 class="sub">Nuestras misiones</h3>
+    <div class="missions">
+      <article class="panel msn">
+        <header><strong>Beta-2</strong><span>27 nov 2026 · Campo de fútbol del Campus</span></header>
+        <p class="cond">Cielo despejado, viento de unos 5 km/h.</p>
+        <p>Despegó recto, pero el paracaídas no se desplegó y el cohete cayó en caída libre. La causa fue que el papel retardante quedó doblado y no tapaba el cuerpo por dentro.</p>
+        <p class="state"><strong>Estado final:</strong> porta-motor y cuerpo inutilizables, aletas con quemaduras y ojiva provisional intacta.</p>
+      </article>
+      <article class="panel msn">
+        <header><strong>Beta-4</strong><span>2 dic 2026 · Campo de fútbol del Campus</span></header>
+        <p class="cond">Viento de unos 15 km/h y nubes.</p>
+        <p>Con todas las piezas de PLA Aero y papel nuevo, subió recto y el paracaídas se desplegó en el apogeo. El descenso fue suave y el viento lo llevó fuera del campus, a unos 8 metros del límite.</p>
+        <p class="state"><strong>Estado final:</strong> <span class="badge">Pendiente</span></p>
+      </article>
+    </div>
+
     <div class="slots">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Misiones en las que participó el equipo</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Fotografías de los lanzamientos</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Ventana GAMMA correspondiente</h3></div>
+        <div class="slot"><span class="badge">Pendiente</span><h3>Fotografías de los lanzamientos</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Fotografía grupal oficial antes del lanzamiento</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Video del despegue en cámara lenta</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Video del vuelo completo</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Fotografía grupal oficial después de la recuperación</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Resultado de la misión</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Estado final del prototipo recuperado</h3></div>
+        <div class="slot"><span class="badge">Pendiente</span><h3>Resultado oficial de la misión</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Contador con el estado final de la misión</h3></div>
-    </div>
+      </div>
 
   </section>
 
   <!-- 09 · RESULTADOS Y CAPACIDAD PREDICTIVA -->
   <section class="section" id="resultados">
     <h2 data-n="09">Resultados y capacidad predictiva</h2>
-    <p class="muted intro">Solo mostraremos datos reales medidos por el equipo.</p>
+    <p class="muted intro">Solo mostramos datos reales; lo que falta aparece como pendiente.</p>
     
     <div class="metrics">
-      <div class="metric"><small>Apogeo predicho · MATLAB</small><strong>—</strong><span class="badge">Sin datos aún</span></div>
-      <div class="metric"><small>Apogeo predicho · RPL</small><strong>—</strong><span class="badge">Sin datos aún</span></div>
-      <div class="metric"><small>Apogeo experimental · altímetro</small><strong>—</strong><span class="badge">Sin datos aún</span></div>
-      <div class="metric"><small>Error porcentual · RPL</small><strong>—</strong><span class="badge">Sin datos aún</span></div>
+      <div class="metric"><small>Apogeo predicho · RPL</small><strong>51.9 m</strong><span class="note">a los 3.83 s</span></div>
+      <div class="metric"><small>Apogeo predicho · MATLAB</small><strong class="pend">—</strong><span class="badge">Por confirmar</span></div>
+      <div class="metric"><small>Apogeo medido · altímetro</small><strong class="pend">—</strong><span class="badge">Sin dato aún</span></div>
+      <div class="metric"><small>Error porcentual · RPL</small><strong class="pend">—</strong><span class="badge">Requiere medición</span></div>
     </div>
-    <div class="slots">
-        <div class="slot"><span class="badge">Pendiente</span><h3>Comparación visual entre predicciones y experimento</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Descripción del comportamiento observado</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Explicación de las discrepancias encontradas</h3></div>
+    <div class="bars" aria-label="Comparación de apogeos">
+      <div class="bar-row"><span>RPL</span><div class="track2"><i style="width:100%"></i></div><b>51.9 m</b></div>
+      <div class="bar-row off"><span>MATLAB</span><div class="track2"></div><b>por confirmar</b></div>
+      <div class="bar-row off"><span>Altímetro</span><div class="track2"></div><b>sin dato aún</b></div>
+    </div>
+    <p class="muted small">El error se calculará como |s<sub>sim</sub> − s<sub>exp</sub>| / s<sub>exp</sub> × 100 %, cuando exista una medición válida del altímetro.</p>
+    <div class="panel">
+      <h3 class="mini">Comportamiento observado</h3>
+      <p>En Beta-4 el paracaídas se abrió cerca del apogeo, como lo anticipó la simulación, y el aterrizaje fue seguro. El viento desvió el descenso.</p>
+      <h3 class="mini" style="margin-top:14px">Posibles causas de discrepancia</h3>
+      <p>El viento, las simplificaciones del modelo (en el ascenso se desprecia el arrastre) y los errores al medir masas y dimensiones. Las confirmaremos cuando tengamos la medición.</p>
     </div>
 
   </section>
@@ -325,13 +389,19 @@
   <section class="section" id="conclusiones">
     <h2 data-n="10">Aprendizajes y conclusiones</h2>
     
+    
+    <div class="two">
+      <article class="panel"><h3 class="mini">Principales dificultades</h3>
+        <ul class="plain"><li>El viento desvió el descenso del paracaídas.</li><li>En Beta-2, el papel retardante mal doblado impidió abrir el paracaídas.</li><li>Medir con precisión las masas y dimensiones de las piezas.</li></ul></article>
+      <article class="panel"><h3 class="mini">Posibles mejoras</h3>
+        <ul class="plain"><li>Lanzar en un lugar con menos viento.</li><li>Mejorar la medición de pesos y dimensiones.</li><li>Hacer más pruebas de lanzamiento para comparar resultados.</li></ul></article>
+    </div>
     <div class="slots">
         <div class="slot"><span class="badge">Pendiente</span><h3>De la ingeniería empírica a la predictiva</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Principales dificultades enfrentadas</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Aprendizajes en Física, Matemáticas y Computación</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Posibles mejoras del proyecto</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Reflexión final del equipo</h3></div>
       </div>
+
   </section>
 
   <!-- 11 · DOCUMENTACIÓN DEL PROYECTO -->
@@ -339,16 +409,23 @@
     <h2 data-n="11">Documentación del proyecto</h2>
     
     
+    <div class="two">
+      <article class="panel"><h3 class="mini">Agradecimientos</h3><ul class="thanks">
+      <li><strong>Optimen</strong> y <strong>Clúster Aeroespacial del Bajío</strong>, socios formadores del reto.</li>
+      <li><strong>David Sánchez Meneses</strong>, por apoyar en la creación del paracaídas.</li>
+      <li><strong>Javier Sandoval Dávila</strong>, por aportar la tela para el paracaídas.</li>
+      <li><strong>Abraham Jaim Alvarado Estrado</strong>, por la idea de usar tela de paraguas y su forma correcta.</li>
+    </ul></article>
+      <article class="panel"><h3 class="mini">Referencias y créditos</h3><ul class="refs"><li>Chucuán Martínez, E. A. (2026). Rocket Physics Lab Sinaloa (RPL). Tecnológico de Monterrey, Campus Sinaloa. <a href="https://echucuan.github.io/rpl/" target="_blank" rel="noopener">echucuan.github.io/rpl/</a></li><li>Glenn Research Center. Conditions for rocket stability. NASA. <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/conditions-for-rocket-stability/" target="_blank" rel="noopener">www1.grc.nasa.gov/beginners-guide-to-aeronautics…</a></li><li>Glenn Research Center. Flight of a model rocket. NASA. <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-of-a-model-rocket/" target="_blank" rel="noopener">www1.grc.nasa.gov/beginners-guide-to-aeronautics…</a></li><li>Glenn Research Center. Specific impulse. NASA. <a href="https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/specific-impulse/" target="_blank" rel="noopener">www1.grc.nasa.gov/beginners-guide-to-aeronautics…</a></li><li>MathWorks. ode45: Solve nonstiff differential equations. MATLAB Documentation. <a href="https://www.mathworks.com/help/matlab/ref/ode45.html" target="_blank" rel="noopener">www.mathworks.com/help/matlab/ref/ode45.html</a></li><li>NASA. What is AzTechSat-1? <a href="https://www.nasa.gov/centers-and-facilities/ames/what-is-aztechsat-1/" target="_blank" rel="noopener">www.nasa.gov/centers-and-facilities/ames/what-is…</a></li></ul></article>
+    </div>
     <div class="slots">
         <div class="slot"><span class="badge">Pendiente</span><h3>Resumen del reporte científico IMRaD</h3></div>
         <div class="slot"><span class="badge">Pendiente</span><h3>Galería de fotografías y videos</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Referencias y créditos</h3></div>
-        <div class="slot"><span class="badge">Pendiente</span><h3>Agradecimientos</h3></div>
-    </div>
+      </div>
     <div class="docs-links">
       <span class="btn btn-disabled" aria-disabled="true">Reporte final · próximamente</span>
+      <a class="btn-ghost" href="https://echucuan.github.io/rpl/" target="_blank" rel="noopener">Rocket Physics Lab Sinaloa</a>
       <a class="btn-ghost" href="https://echucuan.github.io/rocketTecSinaloa2026/" target="_blank" rel="noopener">Rocket Tec Sinaloa 2026</a>
-      <span class="btn-ghost off" aria-disabled="true">Rocket Physics Lab Sinaloa · enlace pendiente</span>
     </div>
 
   </section>
@@ -367,6 +444,7 @@
 <!-- Datos oficiales de las ventanas: se leen directo de la página de Rocket Tec Sinaloa para mantenerse sincronizados -->
 <script src="https://echucuan.github.io/rocketTecSinaloa2026/config.js"></script>
 <script src="js/launch.js"></script>
+<script src="js/graficas.js"></script>
 <script src="js/main.js"></script>
 </body>
 </html>

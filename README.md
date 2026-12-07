@@ -16,3 +16,8 @@ La sección *Ventanas de lanzamiento* lee `config.js` directamente de https://ec
 ## Secciones pendientes
 Los espacios con borde punteado y la etiqueta "Pendiente" (clase `slot` en `index.html`) son los contenidos que faltan.
 Cuando tengas el material, sustituye ese bloque por tu imagen, video o texto. Las métricas de la sección 09 muestran "—" hasta que haya datos reales.
+
+## Archivos
+- `assets/`: imágenes (logo, fotos, gráficas de RPL, diseño del cohete).
+- `assets/datos/`: script de MATLAB y CSV de la simulación (descargables desde la sección 06).
+- Las gráficas del vuelo se cambian entre "Vuelo completo" y "Ascenso" con `js/graficas.js`.
