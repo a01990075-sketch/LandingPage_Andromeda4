@@ -21,3 +21,8 @@ Cuando tengas el material, sustituye ese bloque por tu imagen, video o texto. La
 - `assets/`: imágenes (logo, fotos, gráficas de RPL, diseño del cohete).
 - `assets/datos/`: script de MATLAB y CSV de la simulación (descargables desde la sección 06).
 - Las gráficas del vuelo se cambian entre "Vuelo completo" y "Ascenso" con `js/graficas.js`.
+
+## Visor 3D, videos y fotos
+- Los modelos STL están en `assets/modelos/` (ojiva.stl, aletas.stl); el visor usa three.js incluido en `js/vendor/` (no necesita internet) y se controla en `js/visor3d.js`.
+- Para añadir otra pieza: copia el .stl a `assets/modelos/`, añade un botón con `data-pieza` en `index.html` y una entrada en `piezas` de `js/visor3d.js`.
+- Videos (MP4 H.264) y portadas en `assets/video/`.
