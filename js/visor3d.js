@@ -11,6 +11,7 @@ if (root) {
   const rotBtn = root.querySelector('[data-rot]');
   const piezas = {
     ojiva:  { url: 'assets/modelos/ojiva.stl',  color: 0x8735f5, rotX: -Math.PI / 2, t: 'Ojiva', d: 'Pieza 01 · PLA Aero · 100 mm de largo, 28 mm de diámetro', smooth: true },
+    portamotor: { url: 'assets/modelos/portamotor.stl', color: 0xb98cff, rotX: -Math.PI / 2, t: 'Porta-motor', d: 'Pieza 04 · PLA Aero', smooth: true },
     aletas: { url: 'assets/modelos/aletas.stl', color: 0x00efe7, rotX: 0,             t: 'Aletas delta', d: 'Pieza 05 · PLA Aero · 40 mm en la raíz', smooth: false }
   };
   let renderer, scene, camera, controls, mesh, auto = true, started = false;

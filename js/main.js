@@ -18,7 +18,7 @@
     var now = new Date();
     var diff = end - now;
     if (diff <= 0) {
-      $('clock').innerHTML = '<p class="done" style="font-family:var(--display);font-size:2rem;text-align:center">¡Misión cumplida! Llegamos a Andrómeda.</p>';
+      $('clock').innerHTML = '<p class="done" style="font-family:var(--display);font-size:2rem;text-align:center">¡Misión cumplida! 61 m de apogeo. Llegamos a Andrómeda.</p>';
       setProgress(100);
       return false;
     }
