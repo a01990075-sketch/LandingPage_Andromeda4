@@ -29,6 +29,7 @@
     <a href="#identidad">Identidad</a>
     <a href="#equipo">Equipo</a>
     <a href="#mision">Misión</a>
+    <a href="#ruta">Ruta</a>
     <a href="#manufactura">Diseño</a>
     <a href="#pruebas">Pruebas</a>
     <a href="#vuelo">Vuelo</a>
@@ -63,23 +64,17 @@
   <!-- CRONÓMETRO -->
   <section class="launch" aria-labelledby="launch-title"><div class="launch-in">
     <div class="launch-head">
-      <h2 id="launch-title">Cierre de noviembre</h2>
-      <p id="launch-date" class="muted"></p>
+      <h2 id="launch-title">Misión cumplida</h2>
+      <p id="launch-date" class="muted">Cierre de noviembre · ventana GAMMA-504-04</p>
     </div>
-    <div class="clock" id="clock" role="timer" aria-live="off">
-      <div class="unit"><span class="num" id="d">00</span><span class="lbl">días</span></div>
-      <div class="sep" aria-hidden="true">:</div>
-      <div class="unit"><span class="num" id="h">00</span><span class="lbl">horas</span></div>
-      <div class="sep" aria-hidden="true">:</div>
-      <div class="unit"><span class="num" id="m">00</span><span class="lbl">minutos</span></div>
-      <div class="sep" aria-hidden="true">:</div>
-      <div class="unit"><span class="num" id="s">00</span><span class="lbl">segundos</span></div>
+    <div class="clock" id="clock" role="status">
+      <p class="done" style="font-family:var(--display);font-size:2rem;text-align:center;margin:0">Misión cumplida · 61 m</p>
     </div>
     <div class="track" aria-hidden="true">
-      <div class="bar" id="bar"></div>
-      <svg class="rocket" id="rocket" viewBox="0 0 24 24" width="26" height="26"><path d="M12 2c3 2 5 6 5 10l2 3-4 1-1 5h-4l-1-5-4-1 2-3c0-4 2-8 5-10z" fill="#fff"/></svg>
+      <div class="bar" id="bar" style="width:100%"></div>
+      <svg class="rocket" id="rocket" style="left:100%" viewBox="0 0 24 24" width="26" height="26"><path d="M12 2c3 2 5 6 5 10l2 3-4 1-1 5h-4l-1-5-4-1 2-3c0-4 2-8 5-10z" fill="#fff"/></svg>
     </div>
-    <p class="muted small" id="progress-text"></p>
+    <p class="muted small" id="progress-text">Llegamos a Andrómeda: 61 m de apogeo medidos con el altímetro.</p>
   </div>
   </section>
 
@@ -197,9 +192,24 @@
 
   </section>
 
-  <!-- 04 · DISEÑO Y MANUFACTURA -->
+  <!-- 04 · NUESTRA RUTA DE INGENIERÍA -->
+  <section class="section" id="ruta">
+    <h2 data-n="04">Nuestra ruta de ingeniería</h2>
+    <ol class="route">
+      <li class="done"><span class="n">1</span><span class="t">Formación del equipo e identidad visual<span class="d">Nombre, logo, paleta y slogan del equipo.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">2</span><span class="t">Diseño empírico del paracaídas<span class="d">30 sep – 23 oct 2026 · Cuatro diseños probados desde 10 m y 18 m de altura.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">3</span><span class="t">Modelación física del descenso<span class="d">Caída libre y descenso con paracaídas.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">4</span><span class="t">Simulaciones aerodinámicas<span class="d">Estabilidad del diseño final: centro de masa a 18.6 cm, centro de presión a 24.5 cm, 2.14 calibres.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">5</span><span class="t">Caracterización experimental del motor<span class="d">27 oct 2026 · Prueba estática con sensor de fuerza.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">6</span><span class="t">Diseño y manufactura del cohete<span class="d">Tres prototipos antes del diseño final.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">7</span><span class="t">Simulación y predicción de vuelo<span class="d">Apogeo predicho: RPL 55.3 m y MATLAB 67.7 m.</span></span><span class="st">Listo</span></li>
+      <li class="done"><span class="n">8</span><span class="t">Lanzamientos y validación experimental<span class="d">Misiones Beta-2 y Beta-4, y la ventana oficial GAMMA-504-04 con 61 m medidos.</span></span><span class="st">Listo</span></li>
+    </ol>
+  </section>
+
+  <!-- 05 · DISEÑO Y MANUFACTURA -->
   <section class="section" id="manufactura">
-    <h2 data-n="04">Diseño y manufactura</h2>
+    <h2 data-n="05">Diseño y manufactura</h2>
     
     
     <figure class="figlight">
@@ -225,9 +235,9 @@
 
   </section>
 
-  <!-- 05 · EXPERIMENTACIÓN Y SIMULACIÓN -->
+  <!-- 06 · EXPERIMENTACIÓN Y SIMULACIÓN -->
   <section class="section" id="pruebas">
-    <h2 data-n="05">Experimentación y simulación</h2>
+    <h2 data-n="06">Experimentación y simulación</h2>
     
     
     <div class="two">
@@ -264,9 +274,9 @@
 
   </section>
 
-  <!-- 06 · LA FÍSICA DEL VUELO -->
+  <!-- 07 · LA FÍSICA DEL VUELO -->
   <section class="section" id="vuelo">
-    <h2 data-n="06">La física del vuelo</h2>
+    <h2 data-n="07">La física del vuelo</h2>
     
     
     <p class="big">Las cuatro fases ocurrieron en la simulación del diseño final. En el vuelo Beta-2 el paracaídas no se abrió, así que la fase IV no ocurrió ese día.</p>
@@ -292,9 +302,9 @@
 
   </section>
 
-  <!-- 07 · CAMPAÑA DE LANZAMIENTO -->
+  <!-- 08 · CAMPAÑA DE LANZAMIENTO -->
   <section class="section" id="lanzamiento">
-    <h2 data-n="07">Campaña de lanzamiento</h2>
+    <h2 data-n="08">Campaña de lanzamiento</h2>
     
     
     <h3 class="sub">Ventanas de lanzamiento en vivo</h3>
@@ -351,10 +361,10 @@
 
   </section>
 
-  <!-- 08 · RESULTADOS Y CAPACIDAD PREDICTIVA -->
+  <!-- 09 · RESULTADOS Y CAPACIDAD PREDICTIVA -->
   <section class="section" id="resultados">
-    <h2 data-n="08">Resultados y capacidad predictiva</h2>
-    <p class="muted intro">Solo mostramos datos reales; lo que falta aparece como pendiente.</p>
+    <h2 data-n="09">Resultados y capacidad predictiva</h2>
+    <p class="muted intro">Comparamos lo que predijeron las simulaciones con lo que midió el altímetro.</p>
     
     <div class="metrics">
       <div class="metric"><small>Apogeo predicho · RPL</small><strong>55.3 m</strong><span class="note">subestimó la altura</span></div>
@@ -374,12 +384,20 @@
       <h3 class="mini" style="margin-top:14px">Posibles causas de discrepancia</h3>
       <p>El viento, las simplificaciones del modelo (en el ascenso se desprecia el arrastre) y los errores al medir masas y dimensiones. El modelo de MATLAB del Avance 2 no considera el arrastre.</p>
     </div>
+    <div class="panel">
+      <h3 class="mini">Notas sobre las cifras</h3>
+      <ul class="plain">
+        <li><strong>RPL, 51.9 m y 55.3 m.</strong> Las gráficas de la sección de física del vuelo muestran 51.9 m, de una simulación con el empuje promedio de 1.77 N durante 1.06 s. Para calcular el error usamos 55.3 m, la predicción de RPL que reporta el Avance 2.</li>
+        <li><strong>Beta-4, 62.9 m, y Gamma, 61 m.</strong> Son misiones distintas, cada una con su propia medición. El error de las predicciones se calcula con Gamma (GAMMA-504-04), la misión oficial: 61 m.</li>
+        <li><strong>Datos que no se midieron.</strong> No medimos el coeficiente de arrastre real, que fue supuesto; no se documentó la resolución del altímetro; y no medimos el empuje durante el vuelo, por lo que las simulaciones usan la prueba estática del 27 de octubre.</li>
+      </ul>
+    </div>
 
   </section>
 
-  <!-- 09 · APRENDIZAJES Y CONCLUSIONES -->
+  <!-- 10 · APRENDIZAJES Y CONCLUSIONES -->
   <section class="section" id="conclusiones">
-    <h2 data-n="09">Aprendizajes y conclusiones</h2>
+    <h2 data-n="10">Aprendizajes y conclusiones</h2>
     
     
     <div class="two">
@@ -404,9 +422,9 @@
 
   </section>
 
-  <!-- 10 · DOCUMENTACIÓN DEL PROYECTO -->
+  <!-- 11 · DOCUMENTACIÓN DEL PROYECTO -->
   <section class="section" id="documentacion">
-    <h2 data-n="10">Documentación del proyecto</h2>
+    <h2 data-n="11">Documentación del proyecto</h2>
     
     
     <div>
