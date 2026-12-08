@@ -483,3 +483,4 @@ dialog.apartado::backdrop{background:rgba(4,8,24,.72);backdrop-filter:blur(4px)}
 @media (max-width:420px){.crew{grid-template-columns:1fr 1fr}.member{padding:14px 8px}}
 dialog.apartado{margin:auto}
 .media.videos{grid-template-columns:repeat(2,1fr)}@media (max-width:760px){.media.videos{grid-template-columns:1fr}}
+.media.evid{margin-top:16px}.media.videos{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
